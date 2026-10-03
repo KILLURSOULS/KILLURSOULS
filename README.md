@@ -12,8 +12,6 @@
 
 <p align="center">
 <img src="https://readme-typing-svg.demolab.com?font=Arial&size=16&duration=1&pause=1000&color=088700&center=false&vCenter=true&repeat=false&width=500&height=30&lines=hi+bye%2C+MOSTLY+AFK+but+u+can+w2i%2C+idm" alt="hi bye">
-
-
 <img src="https://i.postimg.cc/hvfLXCB9/IMG-5938.gif" width="25">
 <br>
 call me mutab or mut dan danah bun or cutz WHATEVER u like!
