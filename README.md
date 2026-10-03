@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-hi bye, MOSTLY AFK but u can w2i, idm 
+<font color="#088700">hi bye, MOSTLY AFK but u can w2i, idm</font>
 <img src="https://i.postimg.cc/hvfLXCB9/IMG-5938.gif" width="25">
 <br>
 call me mutab or mut dan danah bun or cutz WHATEVER u like!
