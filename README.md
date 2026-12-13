@@ -19,7 +19,7 @@
 </p>
 
 <div align="center">
-  <img src="https://files.catbox.moe/4m3dv5.gif" width="100%">
+  <img src="https://files.catbox.moe/4m3dv5.gif" width="90">
 </div>
 
 
