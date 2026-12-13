@@ -34,7 +34,7 @@
 
 
 <p align="center">
-<img src="https://i.postimg.cc/c1h6yLW3/IMG-5865.gif" width="400">
+<img src="https://files.catbox.moe/32isdz.gif" width="400">
 
 
 
