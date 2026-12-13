@@ -2,7 +2,7 @@
 <p align="center">
   <img src="https://i.postimg.cc/cC5Qf6Gc/IMG-5866.gif" width="500">
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Orbitron&pause=1000&color=3C7103&width=435&lines=lost+soul.." alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Bitcount+Grid+Double&pause=1000&color=C5DFD3&width=435&lines=My+heart's+a+stereo;It+beats+for+you%2C+so+listen+close;Hear+my+thoughts+in+every+note;Make+me+your+radio+;And+turn+me+up+when+you+feel+low" alt="Typing SVG" /></a>
 
 
 
