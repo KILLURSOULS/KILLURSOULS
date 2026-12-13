@@ -21,7 +21,7 @@
 <div align="center">
   <img src="https://files.catbox.moe/4m3dv5.gif" width="90">
   <img src="https://files.catbox.moe/7m30a4.gif" width="90">
-  <img src="https://files.catbox.moe/2zyvel.gif" width="90">
+  <img src="https://files.catbox.moe/xuj35c.gif" width="90">
   <img src="https://files.catbox.moe/l4ksp1.gif" width="90">
   <img src="https://files.catbox.moe/nz8ynb.gif" width="90">
   <img src="https://files.catbox.moe/nch06h.gif" width="90">
