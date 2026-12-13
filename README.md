@@ -56,3 +56,5 @@
 <p align="center">
   <a href="https://guns.lol/killursouls">Social Accounts</a> .
 </p>
+
+ᨳ𐔌՞҂ ˕ ֊՞𐦯ᜊ
